@@ -1504,6 +1504,34 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://flomart.kz/buket/czggca2dmxspjrxa/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flomart.kz/buket/czggca2dmxspjrxa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flomart.kz/en/bouquet/czggca2dmxspjrxa/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://flomart.kz/en/bouquet/czggca2dmxspjrxa/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flomart.kz/buket/czggca2dmxspjrxa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flomart.kz/en/bouquet/czggca2dmxspjrxa/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://flomart.kz/buket/ga6kokf8mxsplq9d/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flomart.kz/buket/ga6kokf8mxsplq9d/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flomart.kz/en/bouquet/ga6kokf8mxsplq9d/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://flomart.kz/en/bouquet/ga6kokf8mxsplq9d/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://flomart.kz/buket/ga6kokf8mxsplq9d/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://flomart.kz/en/bouquet/ga6kokf8mxsplq9d/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://flomart.kz/bento-tort/nFCuxm5TPctPmHinZBaz/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://flomart.kz/bento-tort/nFCuxm5TPctPmHinZBaz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://flomart.kz/en/bento-cake/nFCuxm5TPctPmHinZBaz/"/>
